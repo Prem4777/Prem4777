@@ -1,16 +1,47 @@
-## Hi there 👋
+<h1 align="center">Hi there 👋, I'm Prem Gajare</h1>
+<h3 align="center">Computer Engineering Student</h3>
+<h3 align="left">👨🏻‍💻 About Me:</h3>
 
-<!--
-**Prem4777/Prem4777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 I'm a 3rd-year **Computer Engineering Student**
+- 💡 Currently exploring **Web development** 
+- 🔍 Learning **FastAPI**, **C++**, and improving problem-solving skills  
+- ⚙️ Interested in understanding **how software systems actually work**
+- 📫 Reach me at: <a href="mailto:yourmail@gmail.com">premgajare2005@gmail.com</a>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="left">🛠 Languages and Tools:</h3>
+<p align="left">
+
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
+![HTML](https://img.shields.io/badge/html%20-%23E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/css%20-%231572B6.svg?&style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript%20-%23323330.svg?&style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
+
+
+</p>
+
+---
+
+
+
+<h3 align="left">🌐 Connect with Me:</h3>
+<p align="left">
+<a href="https://www.linkedin.com/in/prem-gajare-a001662b2" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+
+---
+
+<h3 align="left">🏁 Goals:</h3>
+
+- Build small **FastAPI** projects  
+- Strengthen **C++ problem-solving**  
+- Learn **clean architecture** and **testing fundamentals**  
+- Gradually move from writing code to designing systems  
+
+---
+
+⭐ <em>“Still learning, still experimenting — but always building.”</em>
