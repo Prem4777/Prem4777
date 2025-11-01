@@ -8,7 +8,6 @@
 - ⚙️ Interested in understanding **how software systems actually work**
 - 📫 Reach me at: <a href="mailto:yourmail@gmail.com">premgajare2005@gmail.com</a>
 
----
 
 <h3 align="left">🛠 Languages and Tools:</h3>
 <p align="left">
@@ -25,7 +24,7 @@
 
 </p>
 
----
+
 
 
 
@@ -33,7 +32,7 @@
 <p align="left">
 <a href="https://www.linkedin.com/in/prem-gajare-a001662b2" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
 
----
+
 
 <h3 align="left">🏁 Goals:</h3>
 
@@ -42,6 +41,6 @@
 - Learn **clean architecture** and **testing fundamentals**  
 - Gradually move from writing code to designing systems  
 
----
+
 
 ⭐ <em>“Still learning, still experimenting — but always building.”</em>
