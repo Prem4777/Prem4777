@@ -3,8 +3,7 @@
 <h3 align="left">👨🏻‍💻 About Me:</h3>
 
 - 🎓 I'm a 3rd-year **Computer Engineering Student**
-- 💡 Currently exploring **Web development** 
-- 🔍 Learning **FastAPI**, **C++**, and improving problem-solving skills  
+- 💡 Currently exploring **Backend development** 
 - ⚙️ Interested in understanding **how software systems actually work**
 - 📫 Reach me at: <a href="mailto:yourmail@gmail.com">premgajare2005@gmail.com</a>
 
